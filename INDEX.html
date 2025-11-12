@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>iTechSpec Ltd | 2D & 3D CAD Specialists</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="iTechSpec Ltd provides professional 2D and 3D CAD drawings across architectural, mechanical, MEP and industrial sectors." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: radial-gradient(circle at top, #151c3a 0, #050816 50%);
+      color: #f7f7ff;
+      margin: 0;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; border-radius: 1rem; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 2rem; }
+    h1, h2 { color: #00d1ff; }
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      align-items: center;
+      margin-top: 2rem;
+    }
+    .hero-text h1 span {
+      background: linear-gradient(90deg, #00d1ff, #6a5bff, #ff7ce5);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+    button {
+      background: radial-gradient(circle at top left, #00d1ff, #5b2cff);
+      border: none;
+      border-radius: 999px;
+      padding: 0.75rem 1.5rem;
+      color: #fff;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+    }
+    footer {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      text-align: center;
+      font-size: 0.85rem;
+      color: #a5afc6;
+      padding: 1rem 0;
+      margin-top: 4rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>iTechSpec Ltd</h1>
+      <p>2D & 3D CAD Specialists — delivering precision and reliability across architectural, mechanical, and MEP sectors.</p>
+    </header>
+
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Expert <span>CAD Design</span> Solutions</h1>
+        <p>We offer professional, production-ready 2D and 3D CAD drawings for architects, engineers, contractors, and manufacturers — from concept to construction issue.</p>
+        <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact Us</button>
+      </div>
+
+      <div class="hero-image">
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABAAAAAYACAIAAABn4K39AAEAAElEQVR42nT9X8yve7feBY0xvr/nmXOu9b5v97vr7qZE44Ec2Z5IIoRQgrHCFmKiZZsWCTHhBLCJCZEYgZRwJP9MCcRAlBg0AQIH1hBDaSuNRNhNWzFSNtqi6Im02u7/+3..."
+             alt="Rendered 3D CAD facility — iTechSpec" />
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:4rem;">
+      <h2>Contact Us</h2>
+      <p>Get in touch for a free CAD quotation or to discuss your project.</p>
+      <ul style="list-style:none;padding:0;">
+        <li>Email: <a href="mailto:pally186k@hotmail.com">pally186k@hotmail.com</a></li>
+        <li>Phone: <a href="tel:+447931780048">07931780048</a></li>
+      </ul>
+    </section>
+  </div>
+
+  <footer>
+    © <span id="year"></span> iTechSpec Ltd — All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
